@@ -186,9 +186,7 @@ Portfolio page showcasing Otrava Technologies digital work, design services, and
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Christopher-Mulenga&bg_color=00000000&color=C9B8A8&line=2D3E50&point=E8E3D9&area=true&hide_border=true" alt="Contribution graph" />
 
-</div>
 
 <img width="96%" src="https://streak-stats.demolab.com?user=Christopher-Mulenga&theme=github-dark-blue&hide_border=true&background=00000000&ring=C9B8A8&fire=C9B8A8&currStreakLabel=E8E3D9" alt="Contribution streak" />
 
