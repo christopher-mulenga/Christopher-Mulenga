@@ -128,7 +128,7 @@ The company production site — single HTML/CSS/JS file, no frameworks. Scroll-t
 
 `HTML` `CSS` `JS`
 
-[Live Site](https://otravatechnologies.site/) · [Repo](https://github.com/Christopher-Mulenga/Otrava_Technologies.github.io)
+[Live Site](https://otravatechnologies.online/) · [Repo](https://github.com/Christopher-Mulenga/Otrava_Technologies.github.io)
 
 </td>
 <td width="50%" valign="top">
