@@ -207,8 +207,8 @@ Portfolio page showcasing Otrava Technologies digital work, design services, and
 | Channel | Details |
 |---|---|
 | Personal Email | [mulengachristopher00@gmail.com](mailto:mulengachristopher00@gmail.com) |
-| Otrava Email | [otrava@mail.com](mailto:otrava@mail.com) |
-| Company Website | [otravatechnologies.site](https://otravatechnologies.site/) |
+| Otrava Email | [otrava.it@gmail.com](mailto:otrava.it@gmail.com) |
+| Company Website | [otravatechnologies.site](https://otravatechnologies.online/) |
 | LinkedIn | [christopher-mulenga](https://www.linkedin.com/in/christopher-mulenga/) |
 | WhatsApp Business | +260 779 955 346 |
 
