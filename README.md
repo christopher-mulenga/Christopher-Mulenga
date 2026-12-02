@@ -128,7 +128,7 @@ The company production site — single HTML/CSS/JS file, no frameworks. Scroll-t
 
 `HTML` `CSS` `JS`
 
-[Live Site](https://otravatechnologies.online/) · [Repo](https://github.com/Christopher-Mulenga/Otrava_Technologies.github.io)
+[Live Site](https://otravatechnologies.site/) · [Repo](https://github.com/Christopher-Mulenga/Otrava_Technologies.github.io)
 
 </td>
 <td width="50%" valign="top">
@@ -181,14 +181,16 @@ Portfolio page showcasing Otrava Technologies digital work, design services, and
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Christopher-Mulenga&show_icons=true&theme=github_dark&title_color=C9B8A8&icon_color=C9B8A8&text_color=A8B2BD&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Christopher-Mulenga&layout=compact&theme=github_dark&title_color=C9B8A8&text_color=A8B2BD&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
+<img height="160" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Christopher-Mulenga&show_icons=true&theme=github_dark&title_color=C9B8A8&icon_color=C9B8A8&text_color=A8B2BD&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Christopher-Mulenga&layout=compact&theme=github_dark&title_color=C9B8A8&text_color=A8B2BD&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Christopher-Mulenga&bg_color=00000000&color=C9B8A8&line=C9B8A8&point=E8E3D9&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Christopher-Mulenga&bg_color=00000000&color=C9B8A8&line=2D3E50&point=E8E3D9&area=true&hide_border=true" alt="Contribution graph" />
 
 </div>
+
+<img width="96%" src="https://streak-stats.demolab.com?user=Christopher-Mulenga&theme=github-dark-blue&hide_border=true&background=00000000&ring=C9B8A8&fire=C9B8A8&currStreakLabel=E8E3D9" alt="Contribution streak" />
 
 ---
 
